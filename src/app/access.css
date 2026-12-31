@@ -1,0 +1,242 @@
+.personalRoot {
+  display: contents;
+}
+.signin .identityForm {
+  gap: var(--p-4);
+  padding-block: var(--p-4);
+}
+.identityFields:not([hidden]) {
+  display: grid;
+  gap: var(--p-4);
+}
+.identityForm .title {
+  gap: var(--p-1);
+}
+.identityForm .title .p-btn {
+  padding-inline: var(--p-1);
+  font-size: var(--p-base);
+}
+.demoHint {
+  border-top: 1px solid var(--p-line);
+  padding-top: var(--p-4);
+  font: var(--p-label);
+}
+.localMail {
+  font: var(--p-label);
+  background: var(--p-nav);
+  padding: var(--p-3);
+  border-radius: var(--p-radius-sm);
+  overflow-wrap: anywhere;
+}
+.localMail code,
+.accessForm code {
+  color: var(--p-accent);
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.accessLanding {
+  min-height: 100dvh;
+  background: var(--p-nav);
+}
+.accessLanding header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--p-3);
+  padding: var(--p-4) min(5vw, var(--p-12));
+  background: var(--p-surface);
+  border-bottom: 1px solid var(--p-line);
+}
+.accessLanding main,
+.accessEmpty {
+  max-width: 640px;
+  margin: auto;
+  padding: clamp(24px, 6vh, 64px) var(--p-5);
+}
+.accessLanding small svg {
+  vertical-align: middle;
+  color: var(--p-accent);
+}
+.accessArea {
+  width: min(100%, 1064px);
+  margin-inline: auto;
+}
+.accessArea [data-slot="tabs-list"] {
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: start;
+  gap: var(--p-4);
+  height: auto;
+  row-gap: var(--p-1);
+}
+.accessArea [data-slot="tabs-trigger"] {
+  flex: 0 0 auto;
+  height: var(--p-control);
+  padding-block: var(--p-1);
+  min-height: var(--p-control);
+  padding-inline: var(--p-2);
+}
+.accessArea :is(h2, .p-card),
+.accessLanding .p-card,
+.accessRow,
+.accessForm,
+.accessForm p {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.accessArea h2,
+.accessLanding h2,
+.accessIdentity {
+  display: flex;
+  align-items: center;
+  gap: var(--p-3);
+}
+.accessArea h2 svg,
+.accessLanding h2 svg,
+.accessInfo svg {
+  color: var(--p-accent);
+  vertical-align: middle;
+  flex: none;
+}
+.accessGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--p-4);
+}
+.accessSymbol {
+  display: grid;
+  place-items: center;
+  width: var(--p-control);
+  height: var(--p-control);
+  background: var(--p-tint);
+  border-radius: var(--p-panel);
+  color: var(--p-accent);
+}
+.accessRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--p-4);
+  border-top: 1px solid var(--p-line);
+  padding-top: var(--p-4);
+}
+.accessRow .row {
+  flex-wrap: wrap;
+}
+.accessInfo {
+  display: grid;
+  gap: var(--p-1);
+  flex: 1 1 170px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.accessInfo b {
+  font-weight: 600;
+}
+.accessInfo small {
+  font: var(--p-label);
+  color: var(--p-muted);
+}
+.accessForm .p-field {
+  min-width: 0;
+}
+.accessForm input,
+.accessForm select {
+  min-width: 0;
+  width: 100%;
+}
+.accessForm code {
+  user-select: all;
+}
+.accessDanger.p-btn[data-variant] {
+  color: var(--p-negative);
+}
+.accessQr {
+  justify-self: center;
+  align-self: center;
+  border-radius: var(--p-radius-sm);
+  max-width: 100%;
+}
+.scope span,
+.merchantOption {
+  min-width: 0;
+}
+.scope b,
+.scope small,
+.merchantOption {
+  display: block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  max-width: clamp(104px, 14vw, 224px);
+}
+@media (max-width: 680px) {
+  .accessArea [data-slot="tabs-list"] {
+    column-gap: var(--p-2);
+  }
+  .accessArea [data-slot="tabs-trigger"] {
+    padding-inline: var(--p-1);
+    font-size: var(--p-sm);
+  }
+  .accessLanding header .p-badge {
+    display: none;
+  }
+  .accessLanding main {
+    padding-inline: var(--p-3);
+  }
+  .accessRow {
+    gap: var(--p-3);
+  }
+  .accessInfo {
+    flex-basis: calc(100% - 64px);
+  }
+  .accessArea .p-btn,
+  .accessLanding .p-btn {
+    white-space: normal;
+    line-height: 1.25;
+    height: auto;
+    min-height: var(--p-control);
+  }
+}
+@media (max-width: 440px) {
+  .accessGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .identityForm .title {
+    flex-direction: column;
+    align-items: start;
+  }
+  .accessLanding header .p-btn {
+    font-size: var(--p-sm);
+    padding: var(--p-1);
+  }
+  .accessLanding header .p-btn svg {
+    display: none;
+  }
+  .accessForm .p-input,
+  .identityForm .p-input {
+    font-size: var(--p-md);
+  }
+}
+.accessPersonal summary {
+  cursor: pointer;
+  color: var(--p-accent);
+  font: var(--p-label);
+  padding-block: var(--p-4);
+}
+.accessPersonal summary:focus-visible {
+  outline: 2px solid var(--p-focus);
+}
+@media (max-width: 440px) {
+  .accessArea [data-slot="tabs-list"] {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: var(--p-1);
+  }
+  .accessArea [data-slot="tabs-trigger"] {
+    flex: 1 1 28%;
+    padding-inline: 0;
+  }
+}
